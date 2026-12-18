@@ -14,7 +14,7 @@ Build: `npm run build`. Deploys as a static SPA (`vercel.json` has the rewrite).
 ## Flows
 
 - Landing page: Sign In / Join as a Creator / Get Started open the auth modal
-- Email: an address containing `new` starts a new account (create password, strength rules), any other address is an existing account (password `Password@123`, forgot password flow included)
+- Email: an address containing `new` starts a new account ** (eg: punitha.new@test.com)** (create password, strength rules), any other address is an existing account (password `Password@123`, forgot password flow included)
 - Phone: any 10 digit number, OTP `123456` (wrong code shows the error state, 30s resend timer)
 - Google / Apple buttons sign in with a mock account
 - Complete your profile: username `aanya`, `admin`, `creator`, `karina` are taken (suggestion chips), photo upload accepts PNG/JPG under 5 MB and at least 300x300, with crop
